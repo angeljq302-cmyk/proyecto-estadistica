@@ -1,0 +1,25 @@
+body{
+
+font-family:Arial;
+text-align:center;
+
+}
+
+textarea{
+
+width:400px;
+height:100px;
+
+}
+
+table{
+
+margin:auto;
+
+}
+
+canvas{
+
+width:600px !important;
+
+}

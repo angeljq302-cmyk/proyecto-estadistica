@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Proyecto Probabilidad y Estadística</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>Web App Probabilidad y Estadística</h1>
+
+<h2>Datos</h2>
+
+<textarea id="datos" placeholder="Ingresa mínimo 20 números separados por coma"></textarea>
+
+<br>
+
+<button onclick="generar()">Generar datos aleatorios</button>
+<button onclick="calcular()">Calcular estadísticas</button>
+
+<h2>Resultados</h2>
+
+<div id="resultados"></div>
+
+<h2>Tabla de frecuencias</h2>
+
+<table id="tablaFrecuencia">
+
+<thead>
+
+<tr>
+<th>Dato</th>
+<th>fi</th>
+<th>fr</th>
+<th>Fi</th>
+<th>Fr</th>
+</tr>
+
+</thead>
+
+<tbody></tbody>
+
+</table>
+
+<h2>Gráficas</h2>
+
+<canvas id="histograma"></canvas>
+<canvas id="poligono"></canvas>
+<canvas id="ojiva"></canvas>
+<canvas id="pareto"></canvas>
+
+<h2>Probabilidad</h2>
+
+<input id="favorables" placeholder="casos favorables">
+<input id="totales" placeholder="casos totales">
+
+<button onclick="probabilidad()">Calcular</button>
+
+<p id="resultadoProb"></p>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
